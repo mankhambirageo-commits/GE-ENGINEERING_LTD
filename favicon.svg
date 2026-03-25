@@ -1,0 +1,5 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="100" fill="#1e3a8a"/>
+  <polygon points="290,80 180,280 260,280 220,432 340,220 255,220" fill="#f59e0b"/>
+  <text x="256" y="480" font-family="Arial" font-size="48" font-weight="bold" fill="#3b82f6" text-anchor="middle">GE</text>
+</svg>
